@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ghazaleh 👋
 
-<!--
-**GhazalehHaddad/GhazalehHaddad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst with a Master's degree in Data Mining and experience in analytics, SEO, and web data analysis.
 
-Here are some ideas to get you started:
+## Skills
+- Python (Pandas, NumPy)
+- SQL
+- Data Analysis
+- Data Visualization
+- Excel
+- Google Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- IBM Data Analyst Professional Certificate
+- Advanced SQL
+- Data Visualization
+
+## Projects
+- Stock Analysis Dashboard
+- Web Scraping Projects
+- SEO Data Analysis
+- Network Analysis Research
+
+## Connect With Me
+LinkedIn: linkedin.com/in/ghazaleh-haddad
+
+
+
+Create GitHub profile README
